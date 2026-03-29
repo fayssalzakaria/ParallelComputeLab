@@ -1,0 +1,5 @@
+C:/Users/zakaria fayssal/Documents/Lettres/dipac_parallel_project/build/CMakeFiles/parallel_compute.dir
+C:/Users/zakaria fayssal/Documents/Lettres/dipac_parallel_project/build/CMakeFiles/parallel_compute_lab.dir
+C:/Users/zakaria fayssal/Documents/Lettres/dipac_parallel_project/build/CMakeFiles/parallel_compute_tests.dir
+C:/Users/zakaria fayssal/Documents/Lettres/dipac_parallel_project/build/CMakeFiles/edit_cache.dir
+C:/Users/zakaria fayssal/Documents/Lettres/dipac_parallel_project/build/CMakeFiles/rebuild_cache.dir

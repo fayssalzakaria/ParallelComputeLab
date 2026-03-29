@@ -1,0 +1,2 @@
+C:\msys64\mingw64\bin\ar.exe qc libparallel_compute.a CMakeFiles/parallel_compute.dir/src/matrix.cpp.obj CMakeFiles/parallel_compute.dir/src/monte_carlo.cpp.obj CMakeFiles/parallel_compute.dir/src/thread_pool.cpp.obj
+C:\msys64\mingw64\bin\ranlib.exe libparallel_compute.a
